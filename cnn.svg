@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="240" viewBox="0 0 590 240">
+<style>
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes flow{to{stroke-dashoffset:-32}}
+@keyframes slide{0%,100%{transform:translate(0,0)}25%{transform:translate(60px,0)}50%{transform:translate(60px,60px)}75%{transform:translate(0,60px)}} .k{animation:slide 5s ease-in-out infinite}
+</style>
+<rect width="590" height="240" rx="22" fill="#17121c"/>
+<rect x="1.5" y="1.5" width="587" height="237" rx="21" fill="none" stroke="#F5DEF0" stroke-width="2" opacity=".7"/>
+<text class="s" x="32" y="62" font-size="30" font-weight="800" fill="#F5DEF0">CNN</text>
+<text class="s" x="32" y="98" font-size="18" fill="#b7a9bd">Convolution and max pooling.</text>
+<text class="s" x="32" y="124" font-size="18" fill="#b7a9bd">Work in progress</text>
+<rect x="32" y="166" width="89" height="36" rx="18" fill="#F5DEF0"/>
+<text class="m" x="76.5" y="190" font-size="17" font-weight="700" fill="#17121c" text-anchor="middle">NumPy</text>
+<rect x="400" y="46" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="430" y="46" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="460" y="46" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="490" y="46" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="520" y="46" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="400" y="76" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="430" y="76" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="460" y="76" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="490" y="76" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="520" y="76" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="400" y="106" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="430" y="106" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="460" y="106" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="490" y="106" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="520" y="106" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="400" y="136" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="430" y="136" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="460" y="136" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="490" y="136" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="520" y="136" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="400" y="166" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="430" y="166" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="460" y="166" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="490" y="166" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect x="520" y="166" width="26" height="26" rx="4" fill="#F5DEF0" opacity=".18"/><rect class="k" x="398" y="44" width="90" height="90" rx="8" fill="none" stroke="#C3E85A" stroke-width="4"/>
+</svg>

@@ -1,16 +1,14 @@
-<h2 align="center">Hi, I'm Nifola. Junior AI Engineer</h2>
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Hi, I'm Nifola. Junior AI Engineer, open to opportunities">
+</p>
 
-<p align="center">👋 I learn AI models by building them from scratch, and I'm open to job opportunities.</p>
+<h3 align="center">I learn AI by building it from scratch. Pick a project 👇</h3>
 
-## Projects
+<p align="center">
+  <a href="https://github.com/Nifola/multi-head-attention-from-scratch"><img src="attention.svg" width="49%" alt="Multi-Head Attention in PyTorch"></a>
+  <a href="https://github.com/Nifola/ensemble-learning-experiment"><img src="ensemble.svg" width="49%" alt="Ensemble learning with scikit-learn"></a>
+  <a href="https://github.com/Nifola/cnn-forward-from-scratch"><img src="cnn.svg" width="49%" alt="CNN forward pass with NumPy, work in progress"></a>
+  <a href="https://github.com/Nifola/mlp-from-scratch"><img src="mlp.svg" width="49%" alt="MLP, coming soon"></a>
+</p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Multi-Head Attention](https://github.com/Nifola/multi-head-attention-from-scratch) | The core building block of Transformers | PyTorch |
-| [Ensemble Learning](https://github.com/Nifola/ensemble-learning-experiment) | Single models vs. voting and stacking | scikit-learn |
-| [CNN Forward Pass](https://github.com/Nifola/cnn-forward-from-scratch) *(in progress)* | Convolution and max pooling | NumPy |
-| [MLP](https://github.com/Nifola/mlp-from-scratch) *(in progress)* | Multi-layer perceptron from scratch | Coming soon |
-
-## Tools
-
-Python · PyTorch · NumPy · scikit-learn
+<p align="center"><code>Python</code> · <code>PyTorch</code> · <code>NumPy</code> · <code>scikit-learn</code></p>
