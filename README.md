@@ -2,6 +2,10 @@
   <img src="banner.svg" width="100%" alt="Hi, I'm Nifola. Junior AI Engineer, open to opportunities">
 </p>
 
+<p align="center">
+  <img src="about.svg" width="100%" alt="About me: I studied Computer Science with a concentration in Intelligent Systems. I learn by building from scratch and I'm open to opportunities">
+</p>
+
 <h3 align="center">I learn AI by building it from scratch. Pick a project 👇</h3>
 
 <p align="center">

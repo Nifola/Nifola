@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<style>
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes flow{to{stroke-dashoffset:-32}}
+
+</style>
+<rect width="1200" height="320" rx="22" fill="#17121c"/>
+<circle cx="34" cy="32" r="7" fill="#D6698B"/><circle cx="58" cy="32" r="7" fill="#F5DEF0"/><circle cx="82" cy="32" r="7" fill="#C3E85A"/>
+<text class="m" x="110" y="38" font-size="17" fill="#b7a9bd">about_me.py</text>
+<line x1="0" y1="60" x2="1200" y2="60" stroke="#b7a9bd" opacity=".2"/><text class="m" x="64" y="110" font-size="25" xml:space="preserve"><tspan fill="#b7a9bd">studied       = </tspan><tspan fill="#C3E85A">"Computer Science"</tspan></text><text class="m" x="64" y="154" font-size="25" xml:space="preserve"><tspan fill="#b7a9bd">concentration = </tspan><tspan fill="#D6698B">"Intelligent Systems"</tspan></text><text class="m" x="64" y="198" font-size="25" xml:space="preserve"><tspan fill="#b7a9bd">how_i_learn   = </tspan><tspan fill="#F5DEF0">"by building from scratch"</tspan></text><text class="m" x="64" y="242" font-size="25" xml:space="preserve"><tspan fill="#b7a9bd">status        = </tspan><tspan fill="#C3E85A">"open to opportunities"</tspan></text><rect x="64" y="266" width="13" height="26" fill="#C3E85A" style="animation:pulse 1s steps(2) infinite"/>
+</svg>
